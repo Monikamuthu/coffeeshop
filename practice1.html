@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Coffee Shop</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background-color: rgb(198, 206, 189);
+      font-family: 'Poppins', sans-serif;
+      color: #333;
+    }
+
+    header {
+      text-align: center;
+      background-color: white;
+      color: rgb(12, 5, 5);
+      font-size: 36px;
+      font-family: 'Playfair Display', serif;
+      padding: 40px 20px;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    }
+
+    .box {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 20px;
+      margin: 60px auto;
+      padding: 20px;
+      max-width: 1200px;
+    }
+
+    .card {
+      width: 260px;
+      background-color: white;
+      border-radius: 15px;
+      overflow: hidden;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+      text-align: center;
+      transition: transform 0.3s ease;
+    }
+
+    .card img {
+      width: 100%;
+      height: 320px;
+      object-fit: cover;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .card:hover img {
+      transform: scale(1.05);
+      box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+    }
+
+    .card h1 {
+      font-size: 22px;
+      color: #4b2e2e;
+      padding: 15px 0;
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    footer {
+      text-align: center;
+      background-color: white;
+      color: rgb(12, 5, 5);
+      font-size: 20px;
+      padding: 20px;
+      box-shadow: 0 -4px 8px rgba(0, 0, 0, 0.1);
+      margin-top: 60px;
+    }
+
+    /* Responsive: 2 cards per row on medium screens, 1 on small */
+    @media (max-width: 800px) {
+      .card {
+        width: 45%;
+      }
+    }
+
+    @media (max-width: 500px) {
+      .card {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>☕ Welcome to Cool & Catchy Coffee ☕</header>
+
+  <div class="box">
+    <div class="card">
+      <img src="https://media.istockphoto.com/id/505168330/photo/cup-of-cafe-latte-with-coffee-beans-and-cinnamon-sticks.jpg?s=612x612&w=0&k=20&c=h7v8kAfWOpRapv6hrDwmmB54DqrGQWxlhP_mTeqTQPA=" alt="Cappuccino">
+      <h1>Cappuccino</h1>
+    </div>
+
+    <div class="card">
+      <img src="https://static.vecteezy.com/system/resources/thumbnails/056/489/974/small_2x/rich-mocha-coffee-with-whipped-cream-and-chocolate-drizzle-tray-photo.jpg" alt="Mocha">
+      <h1>Mocha</h1>
+    </div>
+
+    <div class="card">
+      <img src="https://img.freepik.com/free-photo/delicious-quality-coffee-cup_23-2150691369.jpg" alt="Latte">
+      <h1>Latte</h1>
+    </div>
+
+    <div class="card">
+      <img src="https://t4.ftcdn.net/jpg/16/61/07/87/360_F_1661078766_dTbSQtAPhBuBI4SkZ0gC4XFXpE0z0f9r.jpg" alt="Americano">
+      <h1>Americano</h1>
+    </div>
+  </div>
+
+  <footer>📧 monika@gmail.com</footer>
+
+</body>
+</html>
